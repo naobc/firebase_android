@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "com.franlop.android_firebase"
+    namespace = "com.naobc.android_firebase"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.franlop.android_firebase"
+        applicationId = "com.naobc.android_firebase"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

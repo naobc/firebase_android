@@ -1,4 +1,4 @@
-package com.franlop.android_firebase.ui.screens.db
+package com.naobc.android_firebase.ui.screens.db
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box

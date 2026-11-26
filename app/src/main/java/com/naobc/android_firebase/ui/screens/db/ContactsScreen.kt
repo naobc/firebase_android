@@ -1,4 +1,4 @@
-package com.franlop.android_firebase.ui.screens.db
+package com.naobc.android_firebase.ui.screens.db
 
 import android.annotation.SuppressLint
 import androidx.compose.foundation.background
@@ -43,9 +43,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.franlop.android_firebase.model.Contact
-import com.franlop.android_firebase.utils.AuthManager
-import com.franlop.android_firebase.utils.RealtimeManager
+import com.naobc.android_firebase.model.Contact
+import com.naobc.android_firebase.utils.AuthManager
+import com.naobc.android_firebase.utils.RealtimeManager
 
 @SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
 @Composable

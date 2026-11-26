@@ -1,10 +1,10 @@
-package com.franlop.android_firebase
+package com.naobc.android_firebase
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
-import com.franlop.android_firebase.ui.navigation.Navigation
-import com.franlop.android_firebase.ui.theme.AndroidFirebaseTheme
+import com.naobc.android_firebase.ui.navigation.Navigation
+import com.naobc.android_firebase.ui.theme.AndroidFirebaseTheme
 
 class MainActivity : ComponentActivity() {
 

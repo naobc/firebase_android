@@ -1,4 +1,4 @@
-package com.franlop.android_firebase
+package com.naobc.android_firebase
 
 import org.junit.Test
 

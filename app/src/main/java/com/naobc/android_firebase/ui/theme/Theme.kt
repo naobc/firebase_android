@@ -1,4 +1,4 @@
-package com.franlop.android_firebase.ui.theme
+package com.naobc.android_firebase.ui.theme
 
 import android.app.Activity
 import android.os.Build

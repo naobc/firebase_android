@@ -1,4 +1,4 @@
-package com.franlop.android_firebase.ui.screens.auth
+package com.naobc.android_firebase.ui.screens.auth
 
 import android.content.Context
 import android.widget.Toast
@@ -46,12 +46,12 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
-import com.franlop.android_firebase.R
-import com.franlop.android_firebase.ui.navigation.Routes
-import com.franlop.android_firebase.ui.theme.Purple40
-import com.franlop.android_firebase.utils.AnalyticsManager
-import com.franlop.android_firebase.utils.AuthManager
-import com.franlop.android_firebase.utils.AuthRes
+import com.naobc.android_firebase.R
+import com.naobc.android_firebase.ui.navigation.Routes
+import com.naobc.android_firebase.ui.theme.Purple40
+import com.naobc.android_firebase.utils.AnalyticsManager
+import com.naobc.android_firebase.utils.AuthManager
+import com.naobc.android_firebase.utils.AuthRes
 import com.google.android.gms.auth.api.signin.GoogleSignIn
 import com.google.firebase.auth.GoogleAuthProvider
 import kotlinx.coroutines.launch

@@ -1,7 +1,7 @@
-package com.franlop.android_firebase.utils
+package com.naobc.android_firebase.utils
 
 import android.content.Context
-import com.franlop.android_firebase.model.Contact
+import com.naobc.android_firebase.model.Contact
 import com.google.firebase.database.DataSnapshot
 import com.google.firebase.database.DatabaseError
 import com.google.firebase.database.DatabaseReference

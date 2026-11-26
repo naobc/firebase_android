@@ -1,4 +1,4 @@
-package com.franlop.android_firebase.ui.screens
+package com.naobc.android_firebase.ui.screens
 
 import android.content.Context
 import androidx.compose.foundation.Image
@@ -52,14 +52,14 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import coil.compose.AsyncImage
 import coil.request.ImageRequest
-import com.franlop.android_firebase.R
-import com.franlop.android_firebase.ui.navigation.Routes
-import com.franlop.android_firebase.ui.screens.db.ContactsScreen
+import com.naobc.android_firebase.R
+import com.naobc.android_firebase.ui.navigation.Routes
+import com.naobc.android_firebase.ui.screens.db.ContactsScreen
 
-import com.franlop.android_firebase.ui.screens.db.NotesScreen
-import com.franlop.android_firebase.utils.AnalyticsManager
-import com.franlop.android_firebase.utils.AuthManager
-import com.franlop.android_firebase.utils.RealtimeManager
+import com.naobc.android_firebase.ui.screens.db.NotesScreen
+import com.naobc.android_firebase.utils.AnalyticsManager
+import com.naobc.android_firebase.utils.AuthManager
+import com.naobc.android_firebase.utils.RealtimeManager
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

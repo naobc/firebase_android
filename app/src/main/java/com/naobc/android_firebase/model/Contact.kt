@@ -1,4 +1,4 @@
-package com.franlop.android_firebase.model
+package com.naobc.android_firebase.model
 
 data class Contact (
     val key: String? = null,

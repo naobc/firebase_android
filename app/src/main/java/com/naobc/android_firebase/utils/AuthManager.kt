@@ -1,9 +1,9 @@
-package com.franlop.android_firebase.utils
+package com.naobc.android_firebase.utils
 
 import android.content.Context
 import android.content.Intent
 import androidx.activity.result.ActivityResultLauncher
-import com.franlop.android_firebase.R
+import com.naobc.android_firebase.R
 import com.google.android.gms.auth.api.identity.Identity
 import com.google.android.gms.auth.api.signin.GoogleSignIn
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount

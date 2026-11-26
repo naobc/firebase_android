@@ -1,11 +1,11 @@
-package com.franlop.android_firebase.ui.screens
+package com.naobc.android_firebase.ui.screens
 
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import com.franlop.android_firebase.ui.theme.AndroidFirebaseTheme
+import com.naobc.android_firebase.ui.theme.AndroidFirebaseTheme
 
 @Composable
 fun Screen(content: @Composable () -> Unit) {
